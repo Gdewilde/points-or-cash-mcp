@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "points-or-cash": {
+      "type": "http",
+      "url": "https://pointsorcash.app/mcp"
+    }
+  }
+}
