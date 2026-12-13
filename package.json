@@ -1,0 +1,9 @@
+{
+  "name": "points-or-cash-mcp",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Use points or pay cash? Cents-per-point verdicts, transfer partners, award prices, card compare and lounges. Remote, read-only MCP server at https://pointsorcash.app/mcp.",
+  "homepage": "https://pointsorcash.app/mcp-server",
+  "repository": { "type": "git", "url": "https://github.com/Gdewilde/points-or-cash-mcp" },
+  "keywords": ["mcp", "credit card points", "travel rewards", "airline miles", "transfer partners", "award travel"]
+}
