@@ -4,7 +4,7 @@
   "cloudEndpoint": "https://pointsorcash.app/mcp",
   "description": "Use points or pay cash? Cents-per-point verdicts, transfer partners, award prices, card compare and lounges. Remote, read-only MCP server at https://pointsorcash.app/mcp.",
   "homepage": "https://pointsorcash.app/mcp-server",
-  "identifier": "points-or-cash",
+  "identifier": "gdewilde-points-or-cash-mcp",
   "name": "Points or Cash",
   "prompts": [],
   "resources": [
